@@ -4,13 +4,12 @@ import viteLogo from '/vite.svg'
 import './App.css'
 
 function App() {
-const name= "Edwina
-"
+const name= "Edwi"
 
   return (
     <>
       
-   
+   <H1>ewdina</H1>
         
         
     </>
